@@ -1,0 +1,17 @@
+{
+  "name": "teamos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "check:ai": "npm --prefix server run check:ai",
+    "seed": "npm --prefix server run seed",
+    "dev": "node scripts/dev.js",
+    "build": "npm --prefix client run build",
+    "build:demo": "npm --prefix client run build:demo",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test"
+  }
+}

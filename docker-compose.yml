@@ -1,0 +1,9 @@
+# Only MongoDB, for people who do not have it installed: docker compose up -d
+services:
+  mongo:
+    image: mongo:8
+    restart: unless-stopped
+    ports: ["127.0.0.1:27017:27017"]
+    volumes: ["teamos-data:/data/db"]
+volumes:
+  teamos-data:

@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/jetbrains-mono";
+
+@theme {
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --font-sans: "Space Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: #080b0c;
+  --color-side: #050708;
+  --color-card: #101314;
+  --color-raised: #181d1f;
+  --color-hover: #1e2628;
+  --color-line: #243033;
+  --color-line2: #37484c;
+  --color-ink: #ffffff;
+  --color-sub: #a9b5b7;
+  --color-dim: #859498;
+  --color-mint: #5eead4;
+  --color-mintdeep: #112e2c;
+  --color-cyan: #67d7ff;
+  --color-amber: #fbbf24;
+  --color-red: #ff8080;
+  --color-violet: #b49bff;
+}
+
+@layer base {
+  * { border-color: var(--color-line); }
+  html { color-scheme: dark; }
+  body { background: linear-gradient(155deg, #0b1112 0%, #10201f 48%, #0f1a21 100%) fixed var(--color-bg); color: var(--color-ink); font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  button, [role="button"], select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
+  :focus-visible { outline: 2px solid var(--color-mint); outline-offset: 2px; }
+  ::placeholder { color: var(--color-dim); }
+  ::selection { background: #1f6f66; }
+  * { scrollbar-width: thin; scrollbar-color: var(--color-line2) transparent; }
+  dialog { color: inherit; }
+  dialog::backdrop { background: rgb(3 7 6 / 0.72); }
+  input[type="checkbox"], input[type="radio"] { accent-color: var(--color-mint); }
+}
+@layer components {
+  .card { background: var(--color-card); border: 1px solid var(--color-line); border-radius: 16px; }
+  /* Main action: white to ice blue to pale mint, with a soft glow. */
+  .btn-ice { background: linear-gradient(115deg, #fff 0%, #dcf0ff 48%, #cffbee 100%); color: #06100f; font-weight: 600; box-shadow: 0 6px 22px rgb(94 234 212 / .14); transition: box-shadow .2s, filter .2s; }
+  .btn-ice:hover:not(:disabled) { box-shadow: 0 6px 28px rgb(94 234 212 / .34); filter: brightness(1.04); }
+  .nav-on { background: linear-gradient(120deg, #17253c, #1d1c33); box-shadow: inset 0 0 0 1px #3c639c; color: #fff; }
+  .panel-glow { background: linear-gradient(115deg, #143331 0%, #101a31 52%, #17212b 100%); border: 1px solid #2c5f60; box-shadow: 0 14px 44px rgb(20 80 80 / .22); }
+  .topline { position: relative; overflow: hidden; }
+  .topline::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, #5aa9ff, #5eead4 50%, #a78bfa); }
+  .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 0 14px; border-radius: 99px; border: 1px solid #2d6a64; background: #11302e; color: #c9f7ee; font: 500 14px var(--font-mono); }
+  .field { width: 100%; min-height: 42px; background: var(--color-bg); border: 1px solid var(--color-line2); border-radius: 10px; padding: 8px 12px; font-size: 15px; transition: border-color .15s; }
+  .field:hover { border-color: #577178; }
+  .field:focus { outline: none; border-color: var(--color-mint); }
+  .field[aria-invalid="true"] { border-color: var(--color-red); }
+  select.field { appearance: none; padding-right: 32px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23a9b5b7' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; text-overflow: ellipsis; }
+  .prose-ai > * + * { margin-top: .6rem; }
+  .prose-ai ul { list-style: disc; padding-left: 1.15rem; } .prose-ai ol { list-style: decimal; padding-left: 1.3rem; }
+  .prose-ai li + li { margin-top: .3rem; } .prose-ai li::marker { color: var(--color-dim); }
+  .prose-ai strong { color: var(--color-ink); font-weight: 600; } .prose-ai h1, .prose-ai h2, .prose-ai h3 { font-weight: 600; }
+  .prose-ai a { color: var(--color-mint); text-decoration: underline; } .prose-ai code { background: var(--color-raised); padding: 1px 5px; border-radius: 5px; }
+  .prose-ai table { display: block; overflow-x: auto; } .prose-ai th, .prose-ai td { border: 1px solid var(--color-line); padding: 5px 9px; text-align: left; }
+}
+@media (max-width: 640px) { .field { font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
