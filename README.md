@@ -163,3 +163,29 @@ Before real use:
 - Run one server process. To run several, add the Socket.IO Redis adapter and a shared store for rate limits.
 - Put your own privacy policy in place, and back up the database.
 ## Live Link: https://ai-workspace-mw7b.onrender.com
+
+<img width="955" height="460" alt="Dashboard" src="https://github.com/user-attachments/assets/b753bfe4-2a58-4399-9ba8-b642bd5b8cc3" />
+<img width="959" height="463" alt="Landing_page" src="https://github.com/user-attachments/assets/526d15d3-b401-446a-a20e-581d0f6c12c7" />
+<img width="953" height="498" alt="Login_page" src="https://github.com/user-attachments/assets/a353e2c2-b32d-48c3-96b6-ab80e4e121b5" />
+<img width="953" height="472" alt="Messenger_page" src="https://github.com/user-attachments/assets/d1c4a2bc-8cbc-4844-a8a2-e793ab5a9e50" />
+<img width="958" height="457" alt="Projects_page" src="https://github.com/user-attachments/assets/75e116b7-57f6-4da1-be5a-11a6ea1b2e60" />
+<img width="958" height="467" alt="Tasks_page" src="https://github.com/user-attachments/assets/2e15a121-8f94-46db-aa4d-9f014c12d113" />
+<img width="953" height="464" alt="Calendar_page" src="https://github.com/user-attachments/assets/b70e8c06-31cf-4caf-9cd7-3de353c7555a" />
+<img width="953" height="455" alt="Meetings" src="https://github.com/user-attachments/assets/70bb4330-0dd7-4925-9cc0-cb1ad8d89acd" />
+<img width="953" height="461" alt="Documents_page" src="https://github.com/user-attachments/assets/740b04ab-8189-47c6-a854-cf3363ca65af" />
+<img width="953" height="461" alt="Team members" src="https://github.com/user-attachments/assets/92ff6e00-a4f8-4098-ba3a-8a0cc6714a92" />
+<img width="956" height="449" alt="TeamOS AI_page" src="https://github.com/user-attachments/assets/c9d8c048-ddd7-4a4d-93dd-5042f3251f83" />
+<img width="954" height="468" alt="Reports and analytics" src="https://github.com/user-attachments/assets/523e0bb9-6874-482f-85ff-040b83a1f691" />
+<img width="956" height="452" alt="Settings_page" src="https://github.com/user-attachments/assets/3cc0b583-ad90-4bac-b79c-dc47fcd8cea0" />
+
+
+
+
+
+
+
+
+
+
+
+
